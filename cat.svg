@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<style>
+.smoke{fill:none;stroke:#bbb;stroke-width:6;stroke-linecap:round;opacity:0;animation:rise 3s infinite}
+.s2{animation-delay:1s}.s3{animation-delay:2s}
+@keyframes rise{0%{transform:translateY(0);opacity:0}25%{opacity:.7}100%{transform:translateY(-80px);opacity:0}}
+.ember{animation:glow .8s infinite alternate}
+@keyframes glow{from{fill:#ff3b00}to{fill:#ffc400}}
+.tail{transform-origin:260px 260px;animation:wag 3s ease-in-out infinite}
+@keyframes wag{0%,100%{transform:rotate(0)}50%{transform:rotate(12deg)}}
+</style>
+<path class="tail" d="M262 255 q60 0 55 -60" fill="none" stroke="#555" stroke-width="14" stroke-linecap="round"/>
+<ellipse cx="200" cy="235" rx="70" ry="55" fill="#555"/>
+<circle cx="200" cy="140" r="55" fill="#666"/>
+<polygon points="155,105 148,62 187,92" fill="#666"/>
+<polygon points="245,105 252,62 213,92" fill="#666"/>
+<polygon points="170,92 174,52 188,76 200,44 212,76 226,52 230,92" fill="#ffd700" stroke="#b8860b" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="200" cy="48" r="4" fill="#e63946"/>
+<path d="M172 138 q10 8 20 0" stroke="#111" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M208 138 q10 8 20 0" stroke="#111" stroke-width="4" fill="none" stroke-linecap="round"/>
+<polygon points="194,150 206,150 200,158" fill="#f9a8b8"/>
+<rect x="205" y="160" width="55" height="7" rx="2" fill="#f2f2f2" transform="rotate(-10 205 160)"/>
+<circle class="ember" cx="260" cy="152" r="4.5" fill="#ff3b00"/>
+<g transform="translate(260,145)">
+<path class="smoke" d="M0 0 q-12 -15 0 -30 t0 -30"/>
+<path class="smoke s2" d="M0 0 q12 -15 0 -30 t0 -30"/>
+<path class="smoke s3" d="M0 0 q-10 -15 0 -30 t0 -30"/>
+</g>
+</svg>
