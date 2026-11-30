@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="cat.svg" width="300" alt="Kucing raja">
+<img src="kucing.png" width="300" alt="Kucing Raja" style="image-rendering: pixelated;">
 
 <h2>Bahasa yang Saya Pakai</h2>
 
