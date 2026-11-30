@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="cat.svg" width="300" alt="Kucing raja">
+
+<h2>Bahasa yang Saya Pakai</h2>
+
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
@@ -11,3 +17,5 @@
 ![Mojo](https://img.shields.io/badge/Mojo-FF4C1F?style=for-the-badge)
 ![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=black)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+
+</div>
