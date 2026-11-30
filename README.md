@@ -1,7 +1,5 @@
 <div align="center">
-
-<img src="cat.gif" width="100%" alt="Royal Cat">
-
+  <img src="tactical-labs-banner.gif" width="100%" alt="Tactical Labs">
 </div>
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
