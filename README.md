@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="cat.gif" width="300" alt="Kucing Raja">
+<img src="cat.gif" width="100%" alt="Royal Cat">
 
 </div>
 
