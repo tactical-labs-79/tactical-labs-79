@@ -18,12 +18,13 @@
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-<br>
-
-<div align="center">
   <h2> 
- <h2>Father Time Always Wins.</h2>
+ <br>
+<div align="center">
+  <h2>Father Time Always Wins.</h2>
   <p><sub>TACTICAL LABS · EST. 2026</sub></p>
+</div>
+<br>
   </h2>
 
-</div>
+
