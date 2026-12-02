@@ -21,7 +21,6 @@
 <br>
 
 <div align="center">
-  <h3>Father Time Always Wins.</h3>
-  <sub>2026 — Beyond Generations</sub>
+  <img src="father-time.svg" width="100%" alt="Father Time Always Wins">
 </div>
 
