@@ -19,8 +19,23 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 <br>
+
 <div align="center">
-  <h2>Father Time Always Wins.</h2>
-  <p><sub>TACTICAL LABS · EST. 2026</sub></p>
+
+  <h2>
+    ━━━━━━━━━━━━━━━━━━━━━
+  </h2>
+
+  <h3>
+    F A T H E R&nbsp; T I M E&nbsp; A L W A Y S&nbsp; W I N S.
+  </h3>
+
+  <p>
+    <sub>TIME IS THE ONLY THING WE CAN NEVER RECLAIM.</sub>
+  </p>
+
+  <h2>
+    ━━━━━━━━━━━━━━━━━━━━━
+  </h2>
+
 </div>
-<br>
