@@ -21,14 +21,9 @@
 <br>
 
 <div align="center">
-
-  <h2>
-    ━━━━━━━━━━━━━━━━━━━━━
   <h2> 
  <h2>Father Time Always Wins.</h2>
   <p><sub>TACTICAL LABS · EST. 2026</sub></p>
-  <h2>
-    ━━━━━━━━━━━━━━━━━━━━━
   </h2>
 
 </div>
