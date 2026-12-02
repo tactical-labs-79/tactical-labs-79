@@ -24,16 +24,9 @@
 
   <h2>
     ━━━━━━━━━━━━━━━━━━━━━
-  </h2>
-
-  <h3>
-    F A T H E R&nbsp; T I M E&nbsp; A L W A Y S&nbsp; W I N S.
-  </h3>
-
-  <p>
-    <sub>TIME IS THE ONLY THING WE CAN NEVER RECLAIM.</sub>
-  </p>
-
+  <h2> 
+ <h2>Father Time Always Wins.</h2>
+  <p><sub>TACTICAL LABS · EST. 2026</sub></p>
   <h2>
     ━━━━━━━━━━━━━━━━━━━━━
   </h2>
