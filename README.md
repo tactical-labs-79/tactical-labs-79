@@ -18,9 +18,9 @@
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-<br>
-
 <div align="center">
-  <img src="father-time.svg" width="100%" alt="Father Time Always Wins">
+  <h3 style="color:#FFFFFF; text-shadow: 0 0 8px #168BFF, 0 0 18px #168BFF;">
+    Father Time Always Wins.
+  </h3>
 </div>
 
